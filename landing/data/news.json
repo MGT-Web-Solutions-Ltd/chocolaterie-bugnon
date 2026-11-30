@@ -1,6 +1,6 @@
 {
   "$comment": "Actualités de la Chocolaterie du Bugnon. Le premier élément avec \"featured\": true occupe le grand bloc; les suivants (3 max) s'affichent en cartes. Après toute modification: node scripts/render-news.mjs && ./landing/build-for-hostinger.sh",
-  "updated": "2026-10-12",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "ig-17992196994028634",
@@ -37,35 +37,35 @@
       "pinned": true
     },
     {
-      "id": "ig-18127598771508745",
+      "id": "ig-17896450569444571",
       "badge": "Actualité",
-      "eyebrow": "Octobre 2026",
-      "title": "🕸️Nos nouvelles tablettes chocolat au lait🕷️",
-      "text": "",
-      "image": "images/news/ig-18127598771508745.jpg",
-      "imageAlt": "🕸️Nos nouvelles tablettes chocolat au lait🕷️ — Chocolaterie du Bugnon",
+      "eyebrow": "Novembre 2026",
+      "title": "🎄✨ Craquez pour notre Casse-Noisette en chocolat !",
+      "text": "Une délicieuse gourmandise qui cache un cœur fondant de guimauve à la vanille de Madagascar et un praliné maison aux amandes et noisettes. 🍫❤️ Le cadeau parfait pour les fêtes… ou pour se faire plaisir ! 🎁",
+      "image": "images/news/ig-17896450569444571.jpg",
+      "imageAlt": "🎄✨ Craquez pour notre Casse-Noisette en chocolat ! — Chocolaterie du Bugnon",
       "cta": {
         "label": "Voir sur Instagram",
-        "href": "https://www.instagram.com/p/DeRRH-7sZSw/"
+        "href": "https://www.instagram.com/p/DgXyj5UIhf-/"
       },
-      "date": "2026-10-09",
+      "date": "2026-11-30",
       "source": "instagram",
       "review": true,
       "featured": false
     },
     {
-      "id": "ig-18115792345822151",
+      "id": "ig-18291020110293752",
       "badge": "Actualité",
-      "eyebrow": "Octobre 2026",
-      "title": "🎃👻Halloween est la!",
-      "text": "",
-      "image": "images/news/ig-18115792345822151.jpg",
-      "imageAlt": "🎃👻Halloween est la! — Chocolaterie du Bugnon",
+      "eyebrow": "Novembre 2026",
+      "title": "Le cadeau parfait pour les gourmands !",
+      "text": "🎁🎄",
+      "image": "images/news/ig-18291020110293752.jpg",
+      "imageAlt": "Le cadeau parfait pour les gourmands ! — Chocolaterie du Bugnon",
       "cta": {
         "label": "Voir sur Instagram",
-        "href": "https://www.instagram.com/p/DeMR2pEMsD8/"
+        "href": "https://www.instagram.com/p/DgPtu4nIuAd/"
       },
-      "date": "2026-10-07",
+      "date": "2026-11-27",
       "source": "instagram",
       "review": true,
       "featured": false
